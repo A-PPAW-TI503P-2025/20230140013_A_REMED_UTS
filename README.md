@@ -86,7 +86,15 @@ Untuk mengakses fitur tertentu, gunakan tab **Headers** di Postman:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9f203b68-86b2-4798-a0a2-66240d081820" />
 > [Gambar Postman Borrow]
 
-**D. Validasi Error**
+**D. PUT Book**
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4d7e633f-7594-4e1b-a0f5-3f1825bc5cd0" />
+> [Gambar Postman PUT]
+
+**E. DELETE Book**
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/232f7173-c4cf-45eb-9903-182e8696b934" />
+> [Gambar Postman DELETE]
+
+**F. Validasi Error**
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bbddc45f-0ff7-43c2-ba38-df2148cada09" />
 > [Gambar Postman Error Validation]
 
