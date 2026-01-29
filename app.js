@@ -6,6 +6,16 @@ const apiRoutes = require('./routes/api');
 const app = express();
 const PORT = 3000;
 
+app.get('/', (req, res) => {
+    res.send(`
+        <div style="text-align: center; font-family: Arial;">
+            <h1>📚 Library System Backend</h1>
+            <p>Server is running correctly.</p>
+            <p>Gunakan Postman untuk mengakses endpoint <code>/api/books</code></p>
+        </div>
+    `);
+});
+
 // Middleware Body Parser
 app.use(bodyParser.json());
 app.use(bodyParser.urlencoded({ extended: true }));
